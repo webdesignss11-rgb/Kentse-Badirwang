@@ -1,0 +1,37 @@
+{
+  "site": {
+    "name": "Kentse Badirwang",
+    "tagline": "Author | Gender-Based Violence Activist | Founder | Motivational Speaker | Social Justice Advocate",
+    "alternativeTagline": "Transforming Pain into Purpose, and Purpose into Impact.",
+    "email": "bookings@example.com",
+    "location": "Mafikeng, North West Province, South Africa"
+  },
+  "stats": {
+    "communitiesReached": 25,
+    "livesImpacted": 1200,
+    "awarenessCampaigns": 48,
+    "speakingEngagements": 75,
+    "volunteerInitiatives": 18,
+    "survivorsSupported": 350,
+    "workshopsDelivered": 62,
+    "youthPrograms": 20,
+    "partnerships": 14,
+    "volunteerNetwork": 90,
+    "booksDistributed": 500
+  },
+  "book": {
+    "title": "Kattey's Arrow: Cruel Journey to Her Purpose",
+    "synopsis": "A deeply personal and inspiring autobiographical work that reflects resilience, courage, healing, and purpose.",
+    "purchaseLinks": {
+      "amazon": "",
+      "bookstore": ""
+    }
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "youtube": "",
+    "tiktok": ""
+  }
+}
